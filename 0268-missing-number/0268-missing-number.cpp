@@ -7,8 +7,6 @@ public:
             sum += nums[i] ;
         }
 
-        int key = ( (nums.size()+1) * (nums.size() ) /2 ) - sum ;  
-
-        return key ;  
+        return (((nums.size()+1) * (nums.size() ) /2 ) - sum) ; 
     }
 };
